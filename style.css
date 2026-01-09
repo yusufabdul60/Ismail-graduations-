@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #0f3d2e, #1e7f5c);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* 🌟 Glowing stars */
+.star {
+    position: absolute;
+    font-size: 14px;
+    animation: glow 2s infinite alternate, float 6s infinite linear;
+    opacity: 0.8;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #ffd700;
+    }
+    to {
+        text-shadow: 0 0 15px #ffd700, 0 0 25px #ffd700;
+    }
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-100vh);
+    }
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.bismillah {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.main-card {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.2);
+}
+
+.image-box {
+    flex: 1;
+    text-align: center;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 16px;
+    border: 3px solid #ffd700;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.content {
+    flex: 2;
+    text-align: center;
+}
+
+h1 {
+    color: #ffd700;
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+h2 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.details p {
+    font-size: 18px;
+    margin: 6px 0;
+}
+
+.dua {
+    margin-top: 20px;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* 📱 Mobile view */
+@media (max-width: 768px) {
+    .main-card {
+        flex-direction: column;
+    }
+}
